@@ -6,7 +6,7 @@ I'm Clara, a Biomedical Engineer (BSc, MSc) from Madrid, Spain. I am passionate 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/clara-fuertes-novillo)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-green?style=flat-square&logo=minutemailer&logoColor=FFFFFF&labelColor=3A3B3C&color=62F1CD)](mailto:clarafn@hotmail.es)
 
-- 💼 **Experience**: R&D Intern in AI for Medical Imaging at GMV (working alongside radiologists at La Paz University Hospital); Business Development & Data Analytics Intern at Siemens Healthineers.
+- 💼 **Experience**: R&D in AI for Medical Imaging at GMV (partering with La Paz University Hospital); Business Development & Data Analytics Intern at Siemens Healthineers.
 - 🎓 **Education**: MSc in Biomedical Engineering (UPM), BSc in Biomedical Engineering (UPM, Exchange at Eindhoven University of Technology).
 - 📄 **Research**: Co-author of two peer-reviewed papers on Federated Learning for Type 1 Diabetes glucose prediction (*IEEE CBMS 2025 Best Student Paper Award*, *Artificial Intelligence in Medicine*), and MSc Thesis on predicting Multiple Sclerosis progression from longitudinal retinal OCT and clinical data.
 

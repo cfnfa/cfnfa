@@ -1,6 +1,6 @@
 ### Hi everyone 👋
 
-I'm Clara, a Biomedical Engineer (BSc, MSc) from Madrid, Spain. I am passionate about using machine learning, deep learning, and data science to solve clinical and healthcare challenges—from medical imaging and time-series forecasting to privacy-preserving AI.
+I'm Clara, a Biomedical Engineer (BSc, MSc) from Madrid, Spain. I am passionate about using machine learning, deep learning, and data science to solve clinical and healthcare challenges: from medical imaging and time-series forecasting to privacy-preserving AI.
 
 [![Visits Badge](https://komarev.com/ghpvc/?username=cfnfa)](https://github.com/cfnfa)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/clara-fuertes-novillo)
